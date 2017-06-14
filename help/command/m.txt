@@ -1,5 +1,9 @@
-testing multiline
+usage: m [-h] i
 
-newline
-newline
-newline
+test the docstring
+
+positional arguments:
+  i
+
+optional arguments:
+  -h, --help  show this help message and exit
