@@ -1,0 +1,9 @@
+usage: c [-h] context
+
+None
+
+positional arguments:
+  context
+
+optional arguments:
+  -h, --help  show this help message and exit
