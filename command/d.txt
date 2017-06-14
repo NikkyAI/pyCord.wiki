@@ -1,0 +1,11 @@
+usage: d [-h] number [something] [val]
+
+test the docstring
+
+positional arguments:
+  number
+  something
+  val
+
+optional arguments:
+  -h, --help  show this help message and exit
