@@ -1,5 +1,6 @@
 TEST
 	test: None
+		help:
 usage: test [-h] args [args ...]
 
 None
@@ -9,10 +10,10 @@ positional arguments:
 
 optional arguments:
   -h, --help  show this help message and exit
-		help: None
+		usage:
 usage: test [-h] args [args ...]
-		useage: None
 	test2: test number 2, does this end up in --help ?
+		help:
 usage: test2 [-h] NAME number random
 
 test number 2, does this end up in --help ?
@@ -24,10 +25,10 @@ positional arguments:
 
 optional arguments:
   -h, --help  show this help message and exit
-		help: None
+		usage:
 usage: test2 [-h] NAME number random
-		useage: None
 	c: None
+		help:
 usage: c [-h] context
 
 None
@@ -37,10 +38,10 @@ positional arguments:
 
 optional arguments:
   -h, --help  show this help message and exit
-		help: None
+		usage:
 usage: c [-h] context
-		useage: None
 	d: test the docstring
+		help:
 usage: d [-h] number [something] [val]
 
 test the docstring
@@ -52,10 +53,10 @@ positional arguments:
 
 optional arguments:
   -h, --help  show this help message and exit
-		help: None
+		usage:
 usage: d [-h] number [something] [val]
-		useage: None
 	m: test the docstring
+		help:
 usage: m [-h] i
 
 test the docstring
@@ -65,21 +66,21 @@ positional arguments:
 
 optional arguments:
   -h, --help  show this help message and exit
-		help: None
+		usage:
 usage: m [-h] i
-		useage: None
 CORE
 	list: None
+		help:
 usage: list [-h]
 
 None
 
 optional arguments:
   -h, --help  show this help message and exit
-		help: None
+		usage:
 usage: list [-h]
-		useage: None
 	reload: None
+		help:
 usage: reload [-h] module
 
 None
@@ -89,11 +90,11 @@ positional arguments:
 
 optional arguments:
   -h, --help  show this help message and exit
-		help: None
+		usage:
 usage: reload [-h] module
-		useage: None
 SEARCH
 	g: google something
+		help:
 usage: g [-h] s
 
 google something
@@ -103,6 +104,5 @@ positional arguments:
 
 optional arguments:
   -h, --help  show this help message and exit
-		help: None
+		usage:
 usage: g [-h] s
-		useage: None
