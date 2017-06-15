@@ -1,11 +1,19 @@
 TEST
+<class 'str'>
 	test: None
+<class 'str'>
 	test2: test number 2, does this end up in --help ?
+<class 'str'>
 	c: None
+<class 'str'>
 	d: test the docstring
+<class 'str'>
 	m: test the docstring
 CORE
+<class 'str'>
 	list: None
+<class 'str'>
 	reload: None
 SEARCH
+<class 'str'>
 	g: google something
