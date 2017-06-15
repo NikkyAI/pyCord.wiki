@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/nikky/PycharmProjects/pyCord/libcord/libcord.py", line 243, in execute
+    func(**arguments)
+  File "/home/nikky/PycharmProjects/pyCord/libcord/modules/core.py", line 24, in reload
+    for group, cmd_group in cord.cmd_handler.items():
+AttributeError: 'LibCord' object has no attribute 'cmd_handler'
