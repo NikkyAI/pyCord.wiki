@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/nikky/PycharmProjects/pyCord/libcord/libcord.py", line 248, in execute
+    func(**arguments)
+  File "/home/nikky/PycharmProjects/pyCord/libcord/modules/core.py", line 33, in help_function
+    for handler_name, cmd_handler in self.cmd_handlers.items():
+NameError: name 'self' is not defined
