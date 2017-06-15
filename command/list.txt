@@ -1,11 +1,35 @@
 TEST
+None
+...
+
 	test: None
+test number 2, does this end up in --help ?
+...
+
 	test2: test number 2, does this end up in --help ?
+None
+...
+
 	c: None
+test the docstring
+...
+
 	d: test the docstring
+test the docstring
+...
+
 	m: test the docstring
 CORE
+lists all registered commands
+...
+
 	list: lists all registered commands
+reloads a module
+...
+
 	reload: reloads a module
 SEARCH
+google something
+...
+
 	g: google something
