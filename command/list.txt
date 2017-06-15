@@ -5,11 +5,7 @@ TEST
 	d: test the docstring
 	m: test the docstring
 CORE
-	list: 
-        lists all registered commands
-        
-	reload: 
-        reloads a module
-        
+	list: lists all registered commands
+	reload: reloads a module
 SEARCH
 	g: google something
