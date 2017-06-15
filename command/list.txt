@@ -11,8 +11,8 @@ optional arguments:
   -h, --help  show this help message and exit
 		help: None
 Traceback (most recent call last):
-  File "/home/nikky/PycharmProjects/pyCord/libcord/libcord.py", line 247, in execute
-    module_logger.exception("exception executing function")
+  File "/home/nikky/PycharmProjects/pyCord/libcord/libcord.py", line 244, in execute
+    func(**arguments)
   File "/home/nikky/PycharmProjects/pyCord/libcord/modules/core.py", line 21, in list_function
     print(f"\t\tuseage: {cmd.parser.print_useage()}")
 AttributeError: 'ArgumentParser' object has no attribute 'print_useage'
