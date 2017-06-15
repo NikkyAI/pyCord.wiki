@@ -1,35 +1,19 @@
 TEST
-None
-...
-
+<class 'str'>
 	test: None
-test number 2, does this end up in --help ?
-...
-
+<class 'str'>
 	test2: test number 2, does this end up in --help ?
-None
-...
-
+<class 'str'>
 	c: None
-test the docstring
-...
-
+<class 'str'>
 	d: test the docstring
-test the docstring
-...
-
+<class 'str'>
 	m: test the docstring
 CORE
-lists all registered commands
-...
-
+<class 'str'>
 	list: lists all registered commands
-reloads a module
-...
-
+<class 'str'>
 	reload: reloads a module
 SEARCH
-google something
-...
-
+<class 'str'>
 	g: google something
