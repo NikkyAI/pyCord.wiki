@@ -1,108 +1,11 @@
 TEST
 	test: None
-		help:
-usage: test [-h] args [args ...]
-
-None
-
-positional arguments:
-  args
-
-optional arguments:
-  -h, --help  show this help message and exit
-		usage:
-usage: test [-h] args [args ...]
 	test2: test number 2, does this end up in --help ?
-		help:
-usage: test2 [-h] NAME number random
-
-test number 2, does this end up in --help ?
-
-positional arguments:
-  NAME
-  number
-  random
-
-optional arguments:
-  -h, --help  show this help message and exit
-		usage:
-usage: test2 [-h] NAME number random
 	c: None
-		help:
-usage: c [-h] context
-
-None
-
-positional arguments:
-  context
-
-optional arguments:
-  -h, --help  show this help message and exit
-		usage:
-usage: c [-h] context
 	d: test the docstring
-		help:
-usage: d [-h] number [something] [val]
-
-test the docstring
-
-positional arguments:
-  number
-  something
-  val
-
-optional arguments:
-  -h, --help  show this help message and exit
-		usage:
-usage: d [-h] number [something] [val]
 	m: test the docstring
-		help:
-usage: m [-h] i
-
-test the docstring
-
-positional arguments:
-  i
-
-optional arguments:
-  -h, --help  show this help message and exit
-		usage:
-usage: m [-h] i
 CORE
 	list: None
-		help:
-usage: list [-h]
-
-None
-
-optional arguments:
-  -h, --help  show this help message and exit
-		usage:
-usage: list [-h]
 	reload: None
-		help:
-usage: reload [-h] module
-
-None
-
-positional arguments:
-  module
-
-optional arguments:
-  -h, --help  show this help message and exit
-		usage:
-usage: reload [-h] module
 SEARCH
 	g: google something
-		help:
-usage: g [-h] s
-
-google something
-
-positional arguments:
-  s
-
-optional arguments:
-  -h, --help  show this help message and exit
-		usage:
-usage: g [-h] s
