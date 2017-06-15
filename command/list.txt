@@ -1,7 +1,15 @@
 TEST
-Traceback (most recent call last):
-  File "/home/nikky/PycharmProjects/pyCord/libcord/libcord.py", line 244, in execute
-    func(**arguments)
-  File "/home/nikky/PycharmProjects/pyCord/libcord/modules/core.py", line 23, in list_function
-    if cmd.parser.descriptionis is not "None":
-AttributeError: 'ArgumentParser' object has no attribute 'descriptionis'
+	test: None
+	test2: test number 2, does this end up in --help ?
+	c: None
+	d: test the docstring
+	m: test the docstring
+CORE
+	list: 
+        lists all registered commands
+        
+	reload: 
+        reloads a module
+        
+SEARCH
+	g: google something
