@@ -10,9 +10,99 @@ positional arguments:
 optional arguments:
   -h, --help  show this help message and exit
 		help: None
-Traceback (most recent call last):
-  File "/home/nikky/PycharmProjects/pyCord/libcord/libcord.py", line 244, in execute
-    func(**arguments)
-  File "/home/nikky/PycharmProjects/pyCord/libcord/modules/core.py", line 21, in list_function
-    print(f"\t\tuseage: {cmd.parser.print_useage()}")
-AttributeError: 'ArgumentParser' object has no attribute 'print_useage'
+usage: test [-h] args [args ...]
+		useage: None
+	test2: test number 2, does this end up in --help ?
+usage: test2 [-h] NAME number random
+
+test number 2, does this end up in --help ?
+
+positional arguments:
+  NAME
+  number
+  random
+
+optional arguments:
+  -h, --help  show this help message and exit
+		help: None
+usage: test2 [-h] NAME number random
+		useage: None
+	c: None
+usage: c [-h] context
+
+None
+
+positional arguments:
+  context
+
+optional arguments:
+  -h, --help  show this help message and exit
+		help: None
+usage: c [-h] context
+		useage: None
+	d: test the docstring
+usage: d [-h] number [something] [val]
+
+test the docstring
+
+positional arguments:
+  number
+  something
+  val
+
+optional arguments:
+  -h, --help  show this help message and exit
+		help: None
+usage: d [-h] number [something] [val]
+		useage: None
+	m: test the docstring
+usage: m [-h] i
+
+test the docstring
+
+positional arguments:
+  i
+
+optional arguments:
+  -h, --help  show this help message and exit
+		help: None
+usage: m [-h] i
+		useage: None
+CORE
+	list: None
+usage: list [-h]
+
+None
+
+optional arguments:
+  -h, --help  show this help message and exit
+		help: None
+usage: list [-h]
+		useage: None
+	reload: None
+usage: reload [-h] module
+
+None
+
+positional arguments:
+  module
+
+optional arguments:
+  -h, --help  show this help message and exit
+		help: None
+usage: reload [-h] module
+		useage: None
+SEARCH
+	g: google something
+usage: g [-h] s
+
+google something
+
+positional arguments:
+  s
+
+optional arguments:
+  -h, --help  show this help message and exit
+		help: None
+usage: g [-h] s
+		useage: None
