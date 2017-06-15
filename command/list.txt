@@ -1,9 +1,18 @@
 TEST
 	test: None
-		help: <bound method ArgumentParser.print_help of ArgumentParser(prog='test', usage=None, description='None', formatter_class=<class 'argparse.HelpFormatter'>, conflict_handler='error', add_help=True)>
+usage: test [-h] args [args ...]
+
+None
+
+positional arguments:
+  args
+
+optional arguments:
+  -h, --help  show this help message and exit
+		help: None
 Traceback (most recent call last):
   File "/home/nikky/PycharmProjects/pyCord/libcord/libcord.py", line 247, in execute
-    func(**arguments)
+    module_logger.exception("exception executing function")
   File "/home/nikky/PycharmProjects/pyCord/libcord/modules/core.py", line 21, in list_function
-    print(f"\t\tuseage: {cmd.print_useage()}")
-AttributeError: 'Command' object has no attribute 'print_useage'
+    print(f"\t\tuseage: {cmd.parser.print_useage()}")
+AttributeError: 'ArgumentParser' object has no attribute 'print_useage'
