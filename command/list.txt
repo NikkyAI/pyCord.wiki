@@ -11,9 +11,13 @@ TEST
 	m: test the docstring
 CORE
 <class 'str'>
-	list: None
+	list: 
+        lists all registered commands
+        
 <class 'str'>
-	reload: None
+	reload: 
+        reloads a module
+        
 SEARCH
 <class 'str'>
 	g: google something
