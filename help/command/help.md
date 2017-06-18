@@ -1,9 +1,10 @@
-usage: help [-h] command
+usage: dice [-h] a b
 
-lists all registered commands.
+roll dice
 
 positional arguments:
-  command
+  a
+  b
 
 optional arguments:
   -h, --help  show this help message and exit
