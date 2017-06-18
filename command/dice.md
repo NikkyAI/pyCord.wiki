@@ -115,4 +115,4 @@ parser: !!python/object:argparse.ArgumentParser
   prog: dice
   usage: null
 regex_func: !!python/name:libcord._libcord.exec_regex ''
- = 18.0
+ = 15.0
